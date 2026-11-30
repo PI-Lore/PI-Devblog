@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unpublished work: keep drafts out of the public repo
+drafts/
+private/
+*.draft.html
+*-draft.*
+
+# Source and working files (publish exports, not originals)
+*.psd
+*.ai
+*.xcf
+*.blend
+*.kra
+*.zip
+
+# Editor and tool folders
+.vscode/
+.idea/
+*.swp
+
+# Anything that should never be committed
+.env
+*.key
+*.pem
