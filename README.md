@@ -17,8 +17,6 @@ The game is in closed development. These updates are out-of-universe: they descr
 ## Contents
 
 - `index.html`: the latest issue
-- `issues/`: every published issue
-- `images/`: screenshots and artwork used in issues
 
 ## Feedback
 
