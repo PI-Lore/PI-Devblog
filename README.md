@@ -1,8 +1,8 @@
 # Phoenix International Devblog
 
-[Fortnightly] development updates for **Phoenix International**, a dinosaur-themed roleplay game in development on Roblox.
+Fortnightly development updates for **Phoenix International**, a dinosaur-themed roleplay game in development on Roblox.
 
-**Read it:** [link]
+**Read it:** [pi-lore.github.io/PI-Devblog](https://pi-lore.github.io/PI-Devblog/)
 
 ## About the game
 
@@ -10,7 +10,7 @@ Phoenix International is a dinosaur-themed roleplay game on Roblox, inspired by 
 
 ## About this site
 
-A static website. Each issue is an HTML page covering what the development team has built, fixed and is working on. Issues are published every [two weeks].
+A static website. Each issue is an HTML page covering what the development team has built, fixed and is working on. Issues are published every two weeks.
 
 The game is in closed development. These updates are out-of-universe: they describe how the game is being made and are not tied to events inside the game's story.
 
@@ -22,7 +22,7 @@ The game is in closed development. These updates are out-of-universe: they descr
 
 ## Feedback
 
-Join the community Discord: discord.gg/phoenixinternational
+Join the community Discord: [discord.gg/phoenixinternational](https://discord.gg/phoenixinternational)
 
 ## Rights
 
