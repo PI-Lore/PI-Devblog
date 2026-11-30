@@ -22,7 +22,7 @@ The game is in closed development. These updates are out-of-universe: they descr
 
 ## Feedback
 
-Join the community Discord: [link]
+Join the community Discord: discord.gg/phoenixinternational
 
 ## Rights
 
